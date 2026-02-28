@@ -1,0 +1,12 @@
+{
+  "data": [
+    {
+      "id": 1772264060925,
+      "name": "jessica",
+      "email": "jessica@gmail.com",
+      "phone": "9898409423",
+      "image": "https://t4.ftcdn.net/jpg/07/57/61/23/360_F_757612374_09Q9dyxOKbynCiT3hMUyk3iEuoR1RgJy.jpg"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
